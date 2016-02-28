@@ -1,4 +1,4 @@
-# Welcome to the node-gameserver wiki!
+# Welcome to the wesomuga wiki!
 
 ## Concept
 
